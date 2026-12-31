@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://boo06tqobqupt"
+path="res://.godot/imported/Ant 247.mp3-58df5cff311d599147b62bc8f3034966.mp3str"
+
+[deps]
+
+source_file="res://Ant 247.mp3"
+dest_files=["res://.godot/imported/Ant 247.mp3-58df5cff311d599147b62bc8f3034966.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
