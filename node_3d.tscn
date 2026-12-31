@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cbvrilid0x71w" path="res://zucchini/source/Zucchini.glb" id="4_r3fl7"]
 [ext_resource type="Texture2D" uid="uid://doegpgtmmvi8d" path="res://IMG_6666.jpg" id="5_jka67"]
 [ext_resource type="Script" uid="uid://04n8py0ecjox" path="res://cat.gd" id="6_i5arm"]
+[ext_resource type="PackedScene" uid="uid://b0l6wi4pe1m4l" path="res://cc0_-_ice_pick_4.glb" id="7_wc5p8"]
 
 [sub_resource type="Animation" id="Animation_r3fl7"]
 length = 0.001
@@ -187,3 +188,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -280.01355, -998.3048)
 pixel_size = 1.0
 texture = ExtResource("5_jka67")
 script = ExtResource("6_i5arm")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1204105892 instance=ExtResource("7_wc5p8")]
+transform = Transform3D(6.32699, 7.743978, 0, -7.743978, 6.32699, 0, 0, 0, 10, 5.020672, 21.538563, 8.561127)
